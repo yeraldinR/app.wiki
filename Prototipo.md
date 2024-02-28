@@ -1,2 +1,3 @@
-[Capillary care.zip](https://github.com/yeraldinR/app/files/14427295/Capillary.care.zip)
-[Catalogo.zip](https://github.com/yeraldinR/app/files/14427301/Catalogo.zip)
+
+[Catalogo.pdf](https://github.com/yeraldinR/app/files/14427308/Catalogo.pdf)
+[Capillary care.pdf](https://github.com/yeraldinR/app/files/14427310/Capillary.care.pdf)
