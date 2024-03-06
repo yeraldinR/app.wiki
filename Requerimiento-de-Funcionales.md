@@ -1,4 +1,4 @@
-Creación de logo una etiqueta para visualización de las personas
+Creación de logo: una etiqueta para visualización de las personas
 imágenes de fondo para que se vea mas llamativo
 Catalogo  una plantilla para visualizar de los productos.
 PRIORIZABLE
